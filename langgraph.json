@@ -1,0 +1,10 @@
+{
+  "$schema": "https://langgra.ph/schema.json",
+  "dependencies": ["."],
+  "graphs": {
+    "rfq_agent": "./src/fullstack_fde_data_ml/agent/server.py:rfq_agent",
+    "rfq_extraction": "./src/fullstack_fde_data_ml/agent/server.py:rfq_extraction"
+  },
+  "env": ".env",
+  "python_version": "3.12"
+}

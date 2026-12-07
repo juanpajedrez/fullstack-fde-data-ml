@@ -1,0 +1,411 @@
+{
+  "threshold": 0.8,
+  "extraction_accuracy": 1.0,
+  "match_precision": 1.0,
+  "match_recall": 1.0,
+  "additional_metrics": {
+    "rfqs_evaluated": [
+      "rfq_01_email",
+      "rfq_02_clearwater",
+      "rfq_03_tricounty"
+    ],
+    "customer_id_accuracy": 1.0,
+    "line_recall": 1.0,
+    "line_precision": 1.0,
+    "quantity_accuracy": 1.0,
+    "unit_accuracy": 1.0,
+    "part_accuracy": 1.0,
+    "method_accuracy": 1.0,
+    "flags_accuracy": 1.0,
+    "review_accuracy": 1.0,
+    "match_precision_any_confidence": 1.0,
+    "match_recall_any_confidence": 1.0,
+    "threshold_sweep": {
+      "0.5": {
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "0.6": {
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "0.7": {
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "0.75": {
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "0.8": {
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "0.85": {
+        "precision": 1.0,
+        "recall": 0.9412
+      },
+      "0.9": {
+        "precision": 1.0,
+        "recall": 0.9412
+      },
+      "0.95": {
+        "precision": 1.0,
+        "recall": 0.5882
+      }
+    },
+    "as_written_text": {
+      "chrf": 0.9216,
+      "rouge1_fmeasure": 0.8573,
+      "rouge2_fmeasure": 0.8291,
+      "rougeL_fmeasure": 0.8573,
+      "n_pairs": 19
+    },
+    "counts": {
+      "expected_lines": 19,
+      "predicted_lines": 19,
+      "paired_lines": 19,
+      "missed_lines": 0,
+      "spurious_lines": 0,
+      "extracted_ok": 19,
+      "quantity_ok": 19,
+      "unit_ok": 19,
+      "part_ok": 19,
+      "method_ok": 19,
+      "flags_ok": 19,
+      "review_ok": 19,
+      "claimed": 17,
+      "correct_claims": 17,
+      "expected_parts": 17,
+      "recalled": 17
+    },
+    "per_rfq": {
+      "rfq_01_email": {
+        "output_found": true,
+        "customer_id_ok": true,
+        "extraction_accuracy": 1.0,
+        "line_recall": 1.0,
+        "line_precision": 1.0,
+        "quantity_accuracy": 1.0,
+        "unit_accuracy": 1.0,
+        "part_accuracy": 1.0,
+        "method_accuracy": 1.0,
+        "flags_accuracy": 1.0,
+        "review_accuracy": 1.0,
+        "match_precision": 1.0,
+        "match_recall": 1.0,
+        "as_written_chrf": 1.0,
+        "as_written_rouge1_fmeasure": 1.0,
+        "as_written_rouge2_fmeasure": 1.0,
+        "as_written_rougeL_fmeasure": 1.0,
+        "counts": {
+          "expected_lines": 5,
+          "predicted_lines": 5,
+          "paired_lines": 5,
+          "missed_lines": 0,
+          "spurious_lines": 0,
+          "extracted_ok": 5,
+          "quantity_ok": 5,
+          "unit_ok": 5,
+          "part_ok": 5,
+          "method_ok": 5,
+          "flags_ok": 5,
+          "review_ok": 5,
+          "claimed": 4,
+          "correct_claims": 4,
+          "expected_parts": 4,
+          "recalled": 4
+        },
+        "lines": [
+          {
+            "expected_line": 5,
+            "predicted_line": 5,
+            "as_written_similarity": 1.0,
+            "expected_part": null,
+            "predicted_part": null,
+            "confidence": 0.5,
+            "expected_flags": [
+              "needs_human_review"
+            ],
+            "predicted_flags": [
+              "needs_human_review"
+            ]
+          },
+          {
+            "expected_line": 4,
+            "predicted_line": 4,
+            "as_written_similarity": 1.0,
+            "expected_part": "RL165435",
+            "predicted_part": "RL165435",
+            "confidence": 0.9,
+            "expected_flags": [],
+            "predicted_flags": []
+          },
+          {
+            "expected_line": 3,
+            "predicted_line": 3,
+            "as_written_similarity": 1.0,
+            "expected_part": "RL159429",
+            "predicted_part": "RL159429",
+            "confidence": 0.93,
+            "expected_flags": [],
+            "predicted_flags": []
+          },
+          {
+            "expected_line": 2,
+            "predicted_line": 2,
+            "as_written_similarity": 1.0,
+            "expected_part": "RL112676",
+            "predicted_part": "RL112676",
+            "confidence": 0.9,
+            "expected_flags": [],
+            "predicted_flags": []
+          },
+          {
+            "expected_line": 1,
+            "predicted_line": 1,
+            "as_written_similarity": 1.0,
+            "expected_part": "RL171482",
+            "predicted_part": "RL171482",
+            "confidence": 0.9,
+            "expected_flags": [],
+            "predicted_flags": []
+          }
+        ]
+      },
+      "rfq_02_clearwater": {
+        "output_found": true,
+        "customer_id_ok": true,
+        "extraction_accuracy": 1.0,
+        "line_recall": 1.0,
+        "line_precision": 1.0,
+        "quantity_accuracy": 1.0,
+        "unit_accuracy": 1.0,
+        "part_accuracy": 1.0,
+        "method_accuracy": 1.0,
+        "flags_accuracy": 1.0,
+        "review_accuracy": 1.0,
+        "match_precision": 1.0,
+        "match_recall": 1.0,
+        "as_written_chrf": 0.5556,
+        "as_written_rouge1_fmeasure": 0.5482,
+        "as_written_rouge2_fmeasure": 0.4589,
+        "as_written_rougeL_fmeasure": 0.5482,
+        "counts": {
+          "expected_lines": 6,
+          "predicted_lines": 6,
+          "paired_lines": 6,
+          "missed_lines": 0,
+          "spurious_lines": 0,
+          "extracted_ok": 6,
+          "quantity_ok": 6,
+          "unit_ok": 6,
+          "part_ok": 6,
+          "method_ok": 6,
+          "flags_ok": 6,
+          "review_ok": 6,
+          "claimed": 6,
+          "correct_claims": 6,
+          "expected_parts": 6,
+          "recalled": 6
+        },
+        "lines": [
+          {
+            "expected_line": 6,
+            "predicted_line": 6,
+            "as_written_similarity": 0.9,
+            "expected_part": "RL185180",
+            "predicted_part": "RL185180",
+            "confidence": 0.95,
+            "expected_flags": [],
+            "predicted_flags": []
+          },
+          {
+            "expected_line": 5,
+            "predicted_line": 5,
+            "as_written_similarity": 0.9,
+            "expected_part": "RL131850",
+            "predicted_part": "RL131850",
+            "confidence": 0.95,
+            "expected_flags": [],
+            "predicted_flags": []
+          },
+          {
+            "expected_line": 4,
+            "predicted_line": 4,
+            "as_written_similarity": 0.9,
+            "expected_part": "RL194646",
+            "predicted_part": "RL194646",
+            "confidence": 0.9,
+            "expected_flags": [],
+            "predicted_flags": []
+          },
+          {
+            "expected_line": 3,
+            "predicted_line": 3,
+            "as_written_similarity": 0.9,
+            "expected_part": "RL120374",
+            "predicted_part": "RL120374",
+            "confidence": 0.95,
+            "expected_flags": [
+              "discontinued_replaced"
+            ],
+            "predicted_flags": [
+              "discontinued_replaced"
+            ]
+          },
+          {
+            "expected_line": 2,
+            "predicted_line": 2,
+            "as_written_similarity": 0.9,
+            "expected_part": "RL125203",
+            "predicted_part": "RL125203",
+            "confidence": 0.95,
+            "expected_flags": [],
+            "predicted_flags": []
+          },
+          {
+            "expected_line": 1,
+            "predicted_line": 1,
+            "as_written_similarity": 0.9,
+            "expected_part": "RL178907",
+            "predicted_part": "RL178907",
+            "confidence": 0.95,
+            "expected_flags": [],
+            "predicted_flags": []
+          }
+        ]
+      },
+      "rfq_03_tricounty": {
+        "output_found": true,
+        "customer_id_ok": true,
+        "extraction_accuracy": 1.0,
+        "line_recall": 1.0,
+        "line_precision": 1.0,
+        "quantity_accuracy": 1.0,
+        "unit_accuracy": 1.0,
+        "part_accuracy": 1.0,
+        "method_accuracy": 1.0,
+        "flags_accuracy": 1.0,
+        "review_accuracy": 1.0,
+        "match_precision": 1.0,
+        "match_recall": 1.0,
+        "as_written_chrf": 1.0,
+        "as_written_rouge1_fmeasure": 1.0,
+        "as_written_rouge2_fmeasure": 1.0,
+        "as_written_rougeL_fmeasure": 1.0,
+        "counts": {
+          "expected_lines": 8,
+          "predicted_lines": 8,
+          "paired_lines": 8,
+          "missed_lines": 0,
+          "spurious_lines": 0,
+          "extracted_ok": 8,
+          "quantity_ok": 8,
+          "unit_ok": 8,
+          "part_ok": 8,
+          "method_ok": 8,
+          "flags_ok": 8,
+          "review_ok": 8,
+          "claimed": 7,
+          "correct_claims": 7,
+          "expected_parts": 7,
+          "recalled": 7
+        },
+        "lines": [
+          {
+            "expected_line": 8,
+            "predicted_line": 8,
+            "as_written_similarity": 1.0,
+            "expected_part": null,
+            "predicted_part": null,
+            "confidence": 0.91,
+            "expected_flags": [
+              "not_carried"
+            ],
+            "predicted_flags": [
+              "not_carried"
+            ]
+          },
+          {
+            "expected_line": 7,
+            "predicted_line": 7,
+            "as_written_similarity": 1.0,
+            "expected_part": "RL149009",
+            "predicted_part": "RL149009",
+            "confidence": 0.95,
+            "expected_flags": [],
+            "predicted_flags": []
+          },
+          {
+            "expected_line": 6,
+            "predicted_line": 6,
+            "as_written_similarity": 1.0,
+            "expected_part": "RL107944",
+            "predicted_part": "RL107944",
+            "confidence": 0.95,
+            "expected_flags": [],
+            "predicted_flags": []
+          },
+          {
+            "expected_line": 5,
+            "predicted_line": 5,
+            "as_written_similarity": 1.0,
+            "expected_part": "RL124050",
+            "predicted_part": "RL124050",
+            "confidence": 0.8,
+            "expected_flags": [],
+            "predicted_flags": []
+          },
+          {
+            "expected_line": 4,
+            "predicted_line": 4,
+            "as_written_similarity": 1.0,
+            "expected_part": "RL118373",
+            "predicted_part": "RL118373",
+            "confidence": 0.95,
+            "expected_flags": [],
+            "predicted_flags": []
+          },
+          {
+            "expected_line": 3,
+            "predicted_line": 3,
+            "as_written_similarity": 1.0,
+            "expected_part": "RL172063",
+            "predicted_part": "RL172063",
+            "confidence": 0.9,
+            "expected_flags": [],
+            "predicted_flags": []
+          },
+          {
+            "expected_line": 2,
+            "predicted_line": 2,
+            "as_written_similarity": 1.0,
+            "expected_part": "RL179507",
+            "predicted_part": "RL179507",
+            "confidence": 0.95,
+            "expected_flags": [],
+            "predicted_flags": []
+          },
+          {
+            "expected_line": 1,
+            "predicted_line": 1,
+            "as_written_similarity": 1.0,
+            "expected_part": "RL134741",
+            "predicted_part": "RL134741",
+            "confidence": 0.95,
+            "expected_flags": [],
+            "predicted_flags": []
+          }
+        ]
+      }
+    },
+    "definitions": {
+      "extraction_accuracy": "lines with correct quantity and unit / (expected lines + spurious predicted lines)",
+      "match_precision": "correct part numbers / predicted lines with a part number and confidence >= threshold",
+      "match_recall": "expected part numbers predicted with confidence >= threshold / expected lines with a part number",
+      "as_written_text": "torchmetrics CHRFScore and ROUGEScore (F-measure) on as_written of paired lines",
+      "alignment": "greedy pairing by as_written similarity, +0.1 bonus for the same line number"
+    }
+  }
+}
