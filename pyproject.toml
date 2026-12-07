@@ -1,0 +1,51 @@
+[project]
+name = "fullstack-fde-data-ml"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "juanpajedrez", email = "jptriana.martinez@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    # --- orchestration ----
+    "langchain",
+    "langchain-core",
+    "langchain-community",
+    "langgraph",
+    "langgraph-checkpoint",
+    "langgraph-cli[inmem]",
+    "langsmith",
+    # Huggingface (Simulating OCR)
+    "huggingface-hub",
+    # --- PDF processing ---
+    "unstructured[pdf]",
+    # --- OCR Example wiht torch open source models ---
+    "python-doctr",
+    # --- model providers ---
+    "langchain_openai",
+    "langchain-google-genai",
+    # --- infra ----
+    "pydantic",
+    "pydantic-settings",
+    "python-dotenv",
+    # --- notebooks / data ---
+    "jupyter",
+    "ipykernel",
+    "nbformat",
+    "numpy",
+    "pandas",
+    "openpyxl",  # pandas .xlsx reader
+    # Checkpointer and SQL ORM
+    "sqlalchemy",
+    "langgraph-checkpoint-postgres",
+    "psycopg[binary, pool]",
+    "torchmetrics>=1.9.0",
+]
+
+[project.scripts]
+fullstack-fde-data-ml = "fullstack_fde_data_ml:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
